@@ -71,6 +71,7 @@ Depth stretch and offset remain available as optional post-processing controls. 
 - `sdb_provider.py` — QGIS Processing registration.
 - `tutorial.md` — operational checklist and interpretation guidance.
 - `SDB_Manual.pdf` — printable copy of the release guidance.
+- [SDB Production Suite Methodology Guide (PDF)](SDB_Production_Suite_Methodology_Guide.pdf) — detailed field-to-map workflow and explanation of the trainer, spatial validation, diagnostics, and map generation.
 - `CHANGELOG.md` — changes in this release.
 
 ## License and project
